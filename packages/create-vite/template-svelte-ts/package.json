@@ -14,8 +14,8 @@
     "@tsconfig/svelte": "^5.0.6",
     "@types/node": "^24.10.4",
     "svelte": "^5.46.0",
-    "svelte-check": "^4.3.4",
+    "svelte-check": "^4.3.5",
     "typescript": "~5.9.3",
-    "vite": "^7.2.7"
+    "vite": "^7.3.0"
   }
 }
