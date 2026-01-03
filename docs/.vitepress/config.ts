@@ -72,6 +72,9 @@ const versionLinks = ((): DefaultTheme.NavItemWithLink[] => {
   return links
 })()
 
+/**
+ * inlineScript
+ */
 function inlineScript(file: string): HeadConfig {
   return [
     'script',
